@@ -5,14 +5,14 @@ versionCatalogUpdate = "1.1.2"
 
 androidxCore = "1.20.0"
 androidxAppCompat = "1.8.0"
-androidxActivity = "1.13.0"
+androidxActivity = "1.13.1"
 androidxBrowser = "1.10.0"
 androidxConstraintLayout = "2.2.2"
 androidxRecyclerView = "1.4.0"
 material = "1.14.0"
 colorChooser = "0.7.6"
 
-ktlint = "1.8.0"
+ktlint = "2.0.0"
 
 # for release
 
@@ -29,7 +29,7 @@ androidxRecyclerView = { group = "androidx.recyclerview", name = "recyclerview",
 material = { group = "com.google.android.material", name = "material", version.ref = "material" }
 colorChooser = { group = "net.mm2d.color-chooser", name = "color-chooser", version.ref = "colorChooser" }
 
-ktlint = { group = "com.pinterest.ktlint", name = "ktlint-cli", version.ref = "ktlint" }
+ktlint = { group = "io.github.ktlint.core", name = "ktlint-cli", version.ref = "ktlint" }
 
 # for release
 
